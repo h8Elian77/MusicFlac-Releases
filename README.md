@@ -3,9 +3,9 @@
 Repositorio público oficial de distribución de binarios firmados (**APK**) y manifiesto de auto-actualización (`update.json`) para **DriveFLAC**.
 
 ## Descarga directa
-- **Última versión:** [`releases/latest`](https://github.com/h8Elian77/MusicFlac-Releases/releases/latest)
-- **Versión actual:** `v2.6.0`
-- **Requisitos:** Android 8.0+ (`minSdk 26`)
+- **Última versión:** [`releases/latest`](https://github.com/h8Elian77/MusicFlac-Releases/releases/latest) (`v2.8.1`)
+- **Web / PWA:** [https://musicflac.online](https://musicflac.online)
+- **Requisitos Android:** Android 8.0+ (`minSdk 26`)
 
 ## Verificación de integridad
 Cada lanzamiento incluye:
